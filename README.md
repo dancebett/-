@@ -18,3 +18,5 @@
 
 https://www.dancebet.com/
 https://www.dancebet.com/
+
+<img width="1200" height="630" alt="dancebet" src="https://github.com/user-attachments/assets/8864899d-15de-44e3-b64c-877a40e7c920" />
